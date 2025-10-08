@@ -1,0 +1,28 @@
+{
+  "name": "appli",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "ts-node src/index.ts",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "@types/node": "^25.0.9",
+    "@types/readline-sync": "^1.4.8",
+    "@types/uuid": "^10.0.0",
+    "@xenova/transformers": "^2.17.2",
+    "chromadb": "^3.2.2",
+    "dotenv": "^17.2.3",
+    "groq-sdk": "^0.37.0",
+    "readline-sync": "^1.4.10",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3",
+    "uuid": "^13.0.0"
+  }
+}

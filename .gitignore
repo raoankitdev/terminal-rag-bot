@@ -1,0 +1,15 @@
+# Dependencies
+node_modules/
+chroma-env/
+
+# Environment Variables
+.env
+
+# Database Storage (Local)
+chroma_db/
+
+# Build outputs
+dist/
+
+# System Files
+.DS_Store
