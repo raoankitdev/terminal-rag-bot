@@ -6,3 +6,4 @@ Development Log
 - 2025-10-07 18:42:38: Fix typo in comments
 - 2025-10-07 20:27:57: Reformat code
 - 2025-10-08 10:29:32: Debug connection issue
+- 2025-10-08 12:20:53: Improve error handling
