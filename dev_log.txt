@@ -9,3 +9,4 @@ Development Log
 - 2025-10-08 12:20:53: Improve error handling
 - 2025-10-08 13:53:19: Cleanup unused imports
 - 2025-10-08 14:37:42: WIP: implementation details
+- 2025-10-08 16:13:24: Add type definitions
