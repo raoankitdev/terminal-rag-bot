@@ -17,3 +17,4 @@ Development Log
 - 2025-10-08 22:45:27: Improve error handling
 - 2025-10-08 22:51:44: Refactor service initialization
 - 2025-10-09 14:04:41: Debug connection issue
+- 2025-10-09 16:49:01: Improve embeddings quality
