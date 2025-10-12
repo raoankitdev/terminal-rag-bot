@@ -30,3 +30,4 @@ Development Log
 - 2025-10-11 12:32:29: Fix typo in comments
 - 2025-10-11 13:07:56: Fix environment variable loading
 - 2025-10-11 15:55:39: Reformat code
+- 2025-10-12 10:13:30: Improve embeddings quality
