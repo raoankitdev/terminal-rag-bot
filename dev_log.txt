@@ -31,3 +31,4 @@ Development Log
 - 2025-10-11 13:07:56: Fix environment variable loading
 - 2025-10-11 15:55:39: Reformat code
 - 2025-10-12 10:13:30: Improve embeddings quality
+- 2025-10-12 18:37:33: Stabilize vector store connection
