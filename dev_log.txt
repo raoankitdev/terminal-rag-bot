@@ -60,3 +60,4 @@ Development Log
 - 2025-10-17 10:52:42: Fix environment variable loading
 - 2025-10-17 12:07:06: Minor UI tweaks in terminal
 - 2025-10-17 13:01:23: Optimize memory usage
+- 2025-10-17 15:49:58: Update .gitignore
