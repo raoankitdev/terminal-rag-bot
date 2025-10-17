@@ -57,3 +57,4 @@ Development Log
 - 2025-10-16 22:24:21: Fix lint errors
 - 2025-10-17 10:14:42: Improve embeddings quality
 - 2025-10-17 10:22:38: Adjust timeouts
+- 2025-10-17 10:52:42: Fix environment variable loading
