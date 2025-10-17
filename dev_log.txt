@@ -58,3 +58,4 @@ Development Log
 - 2025-10-17 10:14:42: Improve embeddings quality
 - 2025-10-17 10:22:38: Adjust timeouts
 - 2025-10-17 10:52:42: Fix environment variable loading
+- 2025-10-17 12:07:06: Minor UI tweaks in terminal
