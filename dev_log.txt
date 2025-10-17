@@ -55,3 +55,4 @@ Development Log
 - 2025-10-16 16:17:39: Reformat code
 - 2025-10-16 17:37:56: Add initial tests
 - 2025-10-16 22:24:21: Fix lint errors
+- 2025-10-17 10:14:42: Improve embeddings quality
