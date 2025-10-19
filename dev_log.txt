@@ -68,3 +68,4 @@ Development Log
 - 2025-10-19 12:15:07: Improve error handling
 - 2025-10-19 13:18:05: Clean up logging
 - 2025-10-19 19:29:11: Minor UI tweaks in terminal
+- 2025-10-19 21:02:38: Fix async/await usage
