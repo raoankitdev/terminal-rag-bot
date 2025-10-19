@@ -66,3 +66,4 @@ Development Log
 - 2025-10-18 17:39:15: Adjust timeouts
 - 2025-10-18 21:02:37: Adjust timeouts
 - 2025-10-19 12:15:07: Improve error handling
+- 2025-10-19 13:18:05: Clean up logging
