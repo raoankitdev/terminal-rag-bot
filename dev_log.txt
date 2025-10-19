@@ -70,3 +70,4 @@ Development Log
 - 2025-10-19 19:29:11: Minor UI tweaks in terminal
 - 2025-10-19 21:02:38: Fix async/await usage
 - 2025-10-19 21:06:12: Refactor service initialization
+- 2025-10-19 22:36:27: Tweak configuration params
