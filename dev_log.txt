@@ -84,3 +84,4 @@ Development Log
 - 2025-10-22 10:07:33: Fix environment variable loading
 - 2025-10-22 11:40:45: Update dependencies
 - 2025-10-22 14:11:10: Format with Prettier
+- 2025-10-22 16:54:33: Refactor interface
